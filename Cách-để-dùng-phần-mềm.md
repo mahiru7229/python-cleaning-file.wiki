@@ -1,7 +1,6 @@
-## Cách sử dụng phần mềm cho người lần đầu dùng
+## **Cách sử dụng phần mềm cho người lần đầu dùng**
 
 **Xin chào, thì cái wiki này sẽ giúp bạn cách để sử dụng phần mềm này để dọn dẹp file :D**
-
 **Đầu tiên, bạn cần phải chọn nơi trống để có thể bắt đầu việc dọn dẹp.**
 
 **Ví dụ như mình để phần mềm ở đây:**
