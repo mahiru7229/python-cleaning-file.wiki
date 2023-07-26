@@ -16,6 +16,9 @@
 VD: ".pdf": "Adobe Portable Document Format"
 
 **Nhớ là phải có dấu phẩy khi ở dòng mới nha**
+
 ![image](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/1c871aeb-b3f7-490d-baf5-af928d3a9bee)
+
+**Sau khi hoàn thành thì lưu file, sau đó phần mềm sẽ có thể tự sắp xếp file có đuôi bạn vừa thêm vào folder bạn đặt tên.**
 
 
