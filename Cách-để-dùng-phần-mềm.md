@@ -26,7 +26,7 @@
 
 **Sau khi dọn dẹp xong, phần mềm sẽ thông báo và mọi file sẽ vào đúng vị trí của nó:**
 
-![image_2023-07-26_232224985](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/08716349-31db-4a97-8bfa-e4ce6f54cfa5)
+![image](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/7b6a73c3-5cf0-4fcd-87f5-97cbe74aa68c)
 ![image_2023-07-26_232343964](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/01c3f613-d7ac-4b5d-984c-9155622fc3c9)
 
 **Sẽ có một vài lúc file bạn cần sắp xếp nó vẫn ở nguyên đó, đấy là do `extension.json` chưa hỗ trợ dạng file đó, để có thể tự thêm dạng file vào phần mềm, bạn có thể xem [tại đây](https://github.com/mahiru7229/python-cleaning-file/wiki/Thêm-dạng-file-để-phần-mềm-dọn-dẹp).**
