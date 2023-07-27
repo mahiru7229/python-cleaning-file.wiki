@@ -9,7 +9,8 @@
 
 **Tiếp theo, các bạn sẽ chạy file lần đầu tiên, sẽ xuất hiện GUI để các bạn tiện dùng:**
 
-![image_2023-07-26_231349946](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/31ee306c-d464-4659-833a-8dee47d9cb17)
+![image](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/d1c41e2d-88b7-455c-be20-008f7f646084)
+
 
 **Và cũng trong folder đó, phần mềm cũng tự tạo ra 1 file .json và 1 folder tên `need_to_clean`, đây là 2 thứ rất quan trọng của phần mềm:**
 
@@ -21,7 +22,7 @@
 
 **Quay lại với GUI, các bạn nhấn vào nút "Dọn dẹp file":**
 
-![image_2023-07-26_231938867](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/ab56e6bc-4050-4ac7-aa8b-cd9b57aa442e)
+![image](https://github.com/mahiru7229/python-cleaning-file/assets/110292918/397064b9-282f-4c41-b8a6-3caf4a1816e7)
 
 **Sau khi dọn dẹp xong, phần mềm sẽ thông báo và mọi file sẽ vào đúng vị trí của nó:**
 
