@@ -12,7 +12,8 @@
 
 > **B2: Điền vào file `extension.json` như thế này:**
 
-**".đuôi file": "Tên folder dọn dẹp"\n**
+**".đuôi file": "Tên folder dọn dẹp"**
+
 VD: ".pdf": "Adobe Portable Document Format"
 
 **Nhớ là phải có dấu phẩy khi ở dòng mới nha**
